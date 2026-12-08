@@ -1,0 +1,212 @@
+{
+  "entries": [
+    {
+      "id": "ORBIT-STD-AMQP",
+      "name": "AMQP",
+      "abbreviation": null,
+      "category": "protocol",
+      "informationDomains": [
+        "iot-state"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate event, device or state exchange.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-IOT"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-BACNET",
+      "name": "BACnet",
+      "abbreviation": null,
+      "category": "protocol",
+      "informationDomains": [
+        "iot-state"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate event, device or state exchange.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-IOT"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-LORAWAN",
+      "name": "LoRaWAN",
+      "abbreviation": null,
+      "category": "protocol",
+      "informationDomains": [
+        "iot-state"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate event, device or state exchange.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-IOT"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-MODBUS",
+      "name": "Modbus",
+      "abbreviation": null,
+      "category": "protocol",
+      "informationDomains": [
+        "iot-state"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate event, device or state exchange.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-IOT"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-MQTT",
+      "name": "MQTT",
+      "abbreviation": null,
+      "category": "protocol",
+      "informationDomains": [
+        "iot-state"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate event, device or state exchange.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-IOT"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-NGSI-LD",
+      "name": "NGSI-LD",
+      "abbreviation": null,
+      "category": "protocol",
+      "informationDomains": [
+        "iot-state"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate event, device or state exchange.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-IOT"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-OPC-UA",
+      "name": "OPC UA",
+      "abbreviation": null,
+      "category": "protocol",
+      "informationDomains": [
+        "iot-state"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate event, device or state exchange.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-IOT"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-SPARKPLUG",
+      "name": "Sparkplug",
+      "abbreviation": null,
+      "category": "protocol",
+      "informationDomains": [
+        "iot-state"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate event, device or state exchange.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-IOT"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,368 @@
+{
+  "entries": [
+    {
+      "id": "ORBIT-STD-AACE",
+      "name": "AACE",
+      "abbreviation": null,
+      "category": "organization",
+      "informationDomains": [
+        "united-states"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Investigate US-specific applicability, guidance or sources.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-AASHTO",
+      "name": "AASHTO",
+      "abbreviation": null,
+      "category": "organization",
+      "informationDomains": [
+        "united-states"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Investigate US-specific applicability, guidance or sources.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-ASCE",
+      "name": "ASCE",
+      "abbreviation": null,
+      "category": "organization",
+      "informationDomains": [
+        "united-states"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Investigate US-specific applicability, guidance or sources.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-BUILDING-DIGITAL-TWIN-ASSOCIATION",
+      "name": "Building Digital Twin Association",
+      "abbreviation": null,
+      "category": "organization",
+      "informationDomains": [
+        "digital-twin-research"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Compare scope, evaluation evidence and interoperability mechanisms.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-BUILDINGSMART-USA",
+      "name": "buildingSMART USA",
+      "abbreviation": null,
+      "category": "organization",
+      "informationDomains": [
+        "united-states"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Investigate US-specific applicability, guidance or sources.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-CONSTRUCTION-INDUSTRY-INSTITUTE",
+      "name": "Construction Industry Institute",
+      "abbreviation": null,
+      "category": "organization",
+      "informationDomains": [
+        "united-states"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Investigate US-specific applicability, guidance or sources.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-CSI",
+      "name": "CSI",
+      "abbreviation": null,
+      "category": "organization",
+      "informationDomains": [
+        "united-states"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Investigate US-specific applicability, guidance or sources.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-DIGITAL-TWIN-CONSORTIUM",
+      "name": "Digital Twin Consortium",
+      "abbreviation": null,
+      "category": "organization",
+      "informationDomains": [
+        "digital-twin-research"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Compare scope, evaluation evidence and interoperability mechanisms.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-FHWA",
+      "name": "FHWA",
+      "abbreviation": null,
+      "category": "organization",
+      "informationDomains": [
+        "united-states"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Investigate US-specific applicability, guidance or sources.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-LEAN-CONSTRUCTION-INSTITUTE",
+      "name": "Lean Construction Institute",
+      "abbreviation": null,
+      "category": "organization",
+      "informationDomains": [
+        "united-states"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Investigate US-specific applicability, guidance or sources.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-NIBS",
+      "name": "NIBS",
+      "abbreviation": null,
+      "category": "organization",
+      "informationDomains": [
+        "united-states"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Investigate US-specific applicability, guidance or sources.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-NIST",
+      "name": "NIST",
+      "abbreviation": null,
+      "category": "organization",
+      "informationDomains": [
+        "united-states"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Investigate US-specific applicability, guidance or sources.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-OGC",
+      "name": "OGC",
+      "abbreviation": null,
+      "category": "organization",
+      "informationDomains": [
+        "united-states"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Investigate US-specific applicability, guidance or sources.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-USACE",
+      "name": "USACE",
+      "abbreviation": null,
+      "category": "organization",
+      "informationDomains": [
+        "united-states"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Investigate US-specific applicability, guidance or sources.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    }
+  ]
+}

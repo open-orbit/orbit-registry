@@ -1,0 +1,1148 @@
+{
+  "entries": [
+    {
+      "id": "ORBIT-STD-ALICE-TECHNOLOGIES",
+      "name": "ALICE Technologies",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-ASTA-POWERPROJECT",
+      "name": "Asta Powerproject",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-AUTODESK-CONSTRUCTION-CLOUD",
+      "name": "Autodesk Construction Cloud",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-AUTODESK-TANDEM",
+      "name": "Autodesk Tandem",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-BABYLON-JS",
+      "name": "Babylon.js",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-BENTLEY-ITWIN",
+      "name": "Bentley iTwin",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-BONSAI",
+      "name": "Bonsai",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-BUILDOTS",
+      "name": "Buildots",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-CESIUM-ION",
+      "name": "Cesium ion",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-CESIUMJS",
+      "name": "CesiumJS",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-DECK-GL",
+      "name": "deck.gl",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-DOXEL",
+      "name": "Doxel",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-DRONEDEPLOY",
+      "name": "DroneDeploy",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-ECLIPSE-BASYX",
+      "name": "Eclipse BaSyx",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "iot-state"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate event, device or state exchange.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-IOT"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-ECLIPSE-DITTO",
+      "name": "Eclipse Ditto",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "iot-state"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate event, device or state exchange.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-IOT"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-ESRI-ARCGIS",
+      "name": "Esri ArcGIS",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-FIWARE",
+      "name": "FIWARE",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "iot-state"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate event, device or state exchange.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-IOT"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-GDAL",
+      "name": "GDAL",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-IFCOPENSHELL",
+      "name": "IfcOpenShell",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-INEIGHT",
+      "name": "InEight",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-MAPLIBRE",
+      "name": "MapLibre",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-MICROSOFT-PROJECT",
+      "name": "Microsoft Project",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-MPXJ",
+      "name": "MPXJ",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-NAVISWORKS",
+      "name": "Navisworks",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-NVIDIA-OMNIVERSE",
+      "name": "NVIDIA Omniverse",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-OPENLAYERS",
+      "name": "OpenLayers",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-OPENSPACE",
+      "name": "OpenSpace",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-OR-TOOLS",
+      "name": "OR-Tools",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "simulation-optimization"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate scenario representation or reproducible simulation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SIMULATION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-PDAL",
+      "name": "PDAL",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-POTREE",
+      "name": "Potree",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-PRIMAVERA-P6",
+      "name": "Primavera P6",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-PROCORE",
+      "name": "Procore",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-PROJ",
+      "name": "PROJ",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "geospatial"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate georeferencing, feature exchange and spatial representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-QGIS",
+      "name": "QGIS",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-REVIT",
+      "name": "Revit",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "bim-geometry"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate external asset and geometry representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-GEOMETRY"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-SIMPY",
+      "name": "SimPy",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "simulation-optimization"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate scenario representation or reproducible simulation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SIMULATION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-SPECKLE",
+      "name": "Speckle",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-SYNCHRO",
+      "name": "SYNCHRO",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-TERRIAJS",
+      "name": "TerriaJS",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-THAT-OPEN-ENGINE",
+      "name": "That Open Engine",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-THREE-JS",
+      "name": "Three.js",
+      "abbreviation": null,
+      "category": "open-source-implementation",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-TILOS",
+      "name": "TILOS",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-TOUCHPLAN",
+      "name": "Touchplan",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-VPLANNER",
+      "name": "vPlanner",
+      "abbreviation": null,
+      "category": "software-platform",
+      "informationDomains": [
+        "software"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    }
+  ]
+}

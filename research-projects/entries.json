@@ -1,0 +1,244 @@
+{
+  "entries": [
+    {
+      "id": "ORBIT-STD-ASHVIN",
+      "name": "ASHVIN",
+      "abbreviation": null,
+      "category": "research-initiative",
+      "informationDomains": [
+        "digital-twin-research"
+      ],
+      "responsibleOrganization": "European Commission (CORDIS)",
+      "officialUrl": "https://cordis.europa.eu/project/id/958161",
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [
+        "https://cordis.europa.eu/project/id/958161"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "Review construction monitoring, simulation and digital twin validation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-BIM2TWIN",
+      "name": "BIM2TWIN",
+      "abbreviation": null,
+      "category": "research-initiative",
+      "informationDomains": [
+        "digital-twin-research"
+      ],
+      "responsibleOrganization": "European Commission (CORDIS)",
+      "officialUrl": "https://cordis.europa.eu/project/id/958398",
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [
+        "https://cordis.europa.eu/project/id/958398"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "Compare construction production and digital twin platform scope.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-COGITO",
+      "name": "COGITO",
+      "abbreviation": null,
+      "category": "research-initiative",
+      "informationDomains": [
+        "digital-twin-research"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Compare scope, evaluation evidence and interoperability mechanisms.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-CONSLAM",
+      "name": "ConSLAM",
+      "abbreviation": null,
+      "category": "research-initiative",
+      "informationDomains": [
+        "digital-twin-research"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Compare scope, evaluation evidence and interoperability mechanisms.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-DIGITAL-TWIN-CONSTRUCTION",
+      "name": "Digital Twin Construction",
+      "abbreviation": null,
+      "category": "research-initiative",
+      "informationDomains": [
+        "digital-twin-research"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Compare scope, evaluation evidence and interoperability mechanisms.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-LINKED-BUILDING-DATA",
+      "name": "Linked Building Data",
+      "abbreviation": null,
+      "category": "research-initiative",
+      "informationDomains": [
+        "digital-twin-research"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Compare scope, evaluation evidence and interoperability mechanisms.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-NATIONAL-DIGITAL-TWIN-PROGRAMME-UK",
+      "name": "National Digital Twin Programme UK",
+      "abbreviation": null,
+      "category": "research-initiative",
+      "informationDomains": [
+        "digital-twin-research"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Compare scope, evaluation evidence and interoperability mechanisms.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-NIST-DIGITAL-TWIN-CORE",
+      "name": "NIST Digital Twin Core",
+      "abbreviation": null,
+      "category": "research-initiative",
+      "informationDomains": [
+        "manufacturing-twins"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Compare manufacturing twin approaches with construction needs.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-OGC-URBAN-DIGITAL-TWIN-INTEROPERABILITY-PILOT",
+      "name": "OGC Urban Digital Twin Interoperability Pilot",
+      "abbreviation": "UDTIP",
+      "category": "research-initiative",
+      "informationDomains": [
+        "digital-twin-research"
+      ],
+      "responsibleOrganization": "Open Geospatial Consortium",
+      "officialUrl": "https://docs.ogc.org/per/24-067r1.html",
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": "Engineering report",
+      "sourceReferences": [
+        "https://docs.ogc.org/per/24-067r1.html"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "Review reported urban interoperability scenarios and services.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    }
+  ]
+}

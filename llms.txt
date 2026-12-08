@@ -1,0 +1,11 @@
+# ORBIT Registry
+
+> Independent research catalog for built-environment digital twin interoperability.
+
+## Entry points
+
+- [README](README.md): Scope and validation
+- [Manifest](registry.json): Machine-readable locations
+- [Agent guide](AGENTS.md): Editing and verification workflow
+- [Source policy](sources/README.md): Evidence provenance
+- [Releases](RELEASING.md): Compatibility and snapshot procedure

@@ -1,0 +1,498 @@
+{
+  "entries": [
+    {
+      "id": "ORBIT-STD-ADVANCED-WORK-PACKAGING",
+      "name": "Advanced Work Packaging",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "scheduling-execution"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-EXECUTION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-AGENT-BASED-MODELING",
+      "name": "Agent-Based Modeling",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "simulation-optimization"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate scenario representation or reproducible simulation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SIMULATION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-BIM-EXECUTION-PLANNING",
+      "name": "BIM Execution Planning",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "united-states"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Investigate US-specific applicability, guidance or sources.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-CONSTRAINT-PROGRAMMING",
+      "name": "Constraint Programming",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "simulation-optimization"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate scenario representation or reproducible simulation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SIMULATION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-CPM",
+      "name": "CPM",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "scheduling-execution"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-EXECUTION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-DIGITAL-THREAD",
+      "name": "Digital Thread",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "manufacturing-twins"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Compare manufacturing twin approaches with construction needs.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-DIGITAL-TWIN-COMPOSITION",
+      "name": "Digital Twin Composition",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "manufacturing-twins"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Compare manufacturing twin approaches with construction needs.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-DISCRETE-EVENT-SIMULATION",
+      "name": "Discrete Event Simulation",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "simulation-optimization"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate scenario representation or reproducible simulation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SIMULATION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-EARNED-VALUE-MANAGEMENT",
+      "name": "Earned Value Management",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "scheduling-execution"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-EXECUTION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-LAST-PLANNER-SYSTEM",
+      "name": "Last Planner System",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "scheduling-execution"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-EXECUTION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-LINE-OF-BALANCE",
+      "name": "Line of Balance",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "scheduling-execution"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-EXECUTION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-LOCATION-BASED-SCHEDULING",
+      "name": "Location-Based Scheduling",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "scheduling-execution"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-EXECUTION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-LOCATION-BREAKDOWN-STRUCTURE",
+      "name": "Location Breakdown Structure",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "scheduling-execution"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-EXECUTION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-MONTE-CARLO-SIMULATION",
+      "name": "Monte Carlo Simulation",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "simulation-optimization"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate scenario representation or reproducible simulation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SIMULATION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-OPERATIONS-RESEARCH",
+      "name": "Operations Research",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "simulation-optimization"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate scenario representation or reproducible simulation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SIMULATION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-PERT",
+      "name": "PERT",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "scheduling-execution"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-EXECUTION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-RAMI-4-0",
+      "name": "RAMI 4.0",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "manufacturing-twins"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Compare manufacturing twin approaches with construction needs.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-CORE"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-TAKT-PLANNING",
+      "name": "Takt Planning",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "scheduling-execution"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-EXECUTION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-WORK-BREAKDOWN-STRUCTURE",
+      "name": "Work Breakdown Structure",
+      "abbreviation": null,
+      "category": "methodology",
+      "informationDomains": [
+        "scheduling-execution"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-EXECUTION"
+      ]
+    }
+  ]
+}

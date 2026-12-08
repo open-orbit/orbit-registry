@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "status": {
+      "const": "bootstrap"
+    },
+    "canonicalSpecification": {
+      "type": "string",
+      "format": "uri"
+    },
+    "supportedSpecificationVersions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "catalog": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "resources": {
+      "type": "object",
+      "properties": {
+        "bibliography": {
+          "type": "string",
+          "minLength": 1
+        },
+        "coverage": {
+          "type": "string",
+          "minLength": 1
+        },
+        "gapEvidence": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "bibliography",
+        "coverage",
+        "gapEvidence"
+      ],
+      "additionalProperties": false
+    },
+    "entryPoints": {
+      "type": "object",
+      "properties": {
+        "readme": {
+          "type": "string",
+          "minLength": 1
+        },
+        "agents": {
+          "type": "string",
+          "minLength": 1
+        },
+        "llms": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sources": {
+          "type": "string",
+          "minLength": 1
+        },
+        "validation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "release": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "readme",
+        "agents",
+        "llms",
+        "sources",
+        "validation",
+        "release"
+      ],
+      "additionalProperties": false
+    },
+    "validationCommand": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "version",
+    "status",
+    "canonicalSpecification",
+    "supportedSpecificationVersions",
+    "catalog",
+    "resources",
+    "entryPoints",
+    "validationCommand"
+  ],
+  "additionalProperties": false
+}

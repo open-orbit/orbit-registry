@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "status": "bootstrap",
+  "canonicalSpecification": "https://github.com/open-orbit/orbit",
+  "supportedSpecificationVersions": [],
+  "catalog": [
+    "formats/entries.json",
+    "methodologies/entries.json",
+    "ontologies/entries.json",
+    "organizations/entries.json",
+    "platforms/entries.json",
+    "protocols/entries.json",
+    "research-projects/entries.json",
+    "standards/entries.json"
+  ],
+  "resources": {
+    "bibliography": "publications/bibliography.json",
+    "coverage": "assessments/coverage.json",
+    "gapEvidence": "assessments/gap-evidence.json"
+  },
+  "entryPoints": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "llms": "llms.txt",
+    "sources": "sources/README.md",
+    "validation": "tools/check.py",
+    "release": "RELEASING.md"
+  },
+  "validationCommand": "python tools/check.py"
+}

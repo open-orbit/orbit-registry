@@ -1,0 +1,632 @@
+{
+  "entries": [
+    {
+      "id": "ORBIT-STD-CLOUD-OPTIMIZED-GEOTIFF",
+      "name": "Cloud Optimized GeoTIFF",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "geospatial"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate georeferencing, feature exchange and spatial representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-COPC",
+      "name": "COPC",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "reality-capture"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate observation metadata, capture data or evidence links.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-OBSERVATIONS"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-DGN",
+      "name": "DGN",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "bim-geometry"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate external asset and geometry representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-GEOMETRY"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-DWG",
+      "name": "DWG",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "bim-geometry"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate external asset and geometry representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-GEOMETRY"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-DXF",
+      "name": "DXF",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "bim-geometry"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate external asset and geometry representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-GEOMETRY"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-FMU",
+      "name": "FMU",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "simulation-optimization"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate scenario representation or reproducible simulation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SIMULATION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-GEOJSON",
+      "name": "GeoJSON",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "geospatial"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate georeferencing, feature exchange and spatial representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-GEOPACKAGE",
+      "name": "GeoPackage",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "geospatial"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate georeferencing, feature exchange and spatial representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-GEOTIFF",
+      "name": "GeoTIFF",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "geospatial"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate georeferencing, feature exchange and spatial representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-SPATIAL"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-GLB",
+      "name": "GLB",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "bim-geometry"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate external asset and geometry representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-GEOMETRY"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-GLTF",
+      "name": "glTF",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "bim-geometry"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate external asset and geometry representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-GEOMETRY"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-IFCJSON",
+      "name": "ifcJSON",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "bim-geometry"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate external asset and geometry representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-GEOMETRY"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-LANDXML",
+      "name": "LandXML",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "bim-geometry"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate external asset and geometry representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-GEOMETRY"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-LAS",
+      "name": "LAS",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "reality-capture"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate observation metadata, capture data or evidence links.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-OBSERVATIONS"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-LAZ",
+      "name": "LAZ",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "reality-capture"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate observation metadata, capture data or evidence links.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-OBSERVATIONS"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-MICROSOFT-PROJECT-XML",
+      "name": "Microsoft Project XML",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "scheduling-execution"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-EXECUTION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-OBJ",
+      "name": "OBJ",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "bim-geometry"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate external asset and geometry representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-GEOMETRY"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-PCD",
+      "name": "PCD",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "reality-capture"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate observation metadata, capture data or evidence links.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-OBSERVATIONS"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-PLY",
+      "name": "PLY",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "bim-geometry",
+        "reality-capture"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate external asset and geometry representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-GEOMETRY",
+        "ORBIT-MOD-OBSERVATIONS"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-PRIMAVERA-XER",
+      "name": "Primavera XER",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "scheduling-execution"
+      ],
+      "responsibleOrganization": "Oracle",
+      "officialUrl": "https://docs.oracle.com/cd/F88968_01/English/admin/p6_pro_importing_exporting/export_projects_to_an_xer_file.htm",
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [
+        "https://docs.oracle.com/cd/F88968_01/English/admin/p6_pro_importing_exporting/export_projects_to_an_xer_file.htm"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "Evaluate project export and scheduling metadata preservation.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-EXECUTION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-PRIMAVERA-XML",
+      "name": "Primavera XML",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "scheduling-execution"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-EXECUTION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-SDEF",
+      "name": "SDEF",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "scheduling-execution"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-EXECUTION"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-STEP",
+      "name": "STEP",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "bim-geometry"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate external asset and geometry representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-GEOMETRY"
+      ]
+    },
+    {
+      "id": "ORBIT-STD-STL",
+      "name": "STL",
+      "abbreviation": null,
+      "category": "exchange-format",
+      "informationDomains": [
+        "bim-geometry"
+      ],
+      "responsibleOrganization": null,
+      "officialUrl": null,
+      "specificationUrl": null,
+      "repositoryUrl": null,
+      "version": null,
+      "publicationDate": null,
+      "license": null,
+      "standardizationStatus": null,
+      "sourceReferences": [],
+      "verificationStatus": "unverified",
+      "verificationDate": null,
+      "relevance": "Evaluate external asset and geometry representations.",
+      "potentialIntegrationPoints": [],
+      "knownLimitations": null,
+      "relatedModules": [
+        "ORBIT-MOD-GEOMETRY"
+      ]
+    }
+  ]
+}
