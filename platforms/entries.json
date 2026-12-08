@@ -242,20 +242,22 @@
       "informationDomains": [
         "software"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "Cesium",
+      "officialUrl": "https://cesium.com/platform/cesiumjs/",
       "specificationUrl": null,
-      "repositoryUrl": null,
+      "repositoryUrl": "https://github.com/CesiumGS/cesium",
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "sourceReferences": [
+        "https://cesium.com/platform/cesiumjs/"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "Open-source browser engine for visualizing terrain and geospatial 3D content.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "Rendering success alone gives no evidence that schedule or resource semantics survive an exchange.",
       "relatedModules": [
         "ORBIT-MOD-CORE"
       ]
@@ -476,20 +478,22 @@
       "informationDomains": [
         "software"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "IfcOpenShell contributors",
+      "officialUrl": "https://github.com/IfcOpenShell/IfcOpenShell",
       "specificationUrl": null,
-      "repositoryUrl": null,
+      "repositoryUrl": "https://github.com/IfcOpenShell/IfcOpenShell",
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate interoperability evidence through implementation and mapping tests.",
+      "sourceReferences": [
+        "https://github.com/IfcOpenShell/IfcOpenShell"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "Open-source IFC library and tools for reading, writing and processing IFC data.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "Published support is distinct from the feature retention measured in a given test.",
       "relatedModules": [
         "ORBIT-MOD-CORE"
       ]

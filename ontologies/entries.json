@@ -34,20 +34,22 @@
       "informationDomains": [
         "semantics"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "W3C Linked Building Data Community Group",
+      "officialUrl": "https://w3c-lbd-cg.github.io/bot/",
       "specificationUrl": null,
       "repositoryUrl": null,
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate shared terminology, constraint or provenance representation.",
+      "sourceReferences": [
+        "https://w3c-lbd-cg.github.io/bot/"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "The ontology describes buildings, spatial zones, elements and their topological relationships.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "The reviewed ontology supplies topology; process bindings and activity precedence require additional terms.",
       "relatedModules": [
         "ORBIT-MOD-CORE"
       ]
@@ -170,20 +172,22 @@
       "informationDomains": [
         "semantics"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "Technical University of Munich",
+      "officialUrl": "https://dtc-ontology.cms.ed.tum.de/ontology/v2/",
       "specificationUrl": null,
       "repositoryUrl": null,
-      "version": null,
+      "version": "2024-07-31",
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate shared terminology, constraint or provenance representation.",
+      "sourceReferences": [
+        "https://dtc-ontology.cms.ed.tum.de/ontology/v2/"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "The ontology represents construction process plans, actual states and resources, and imports GeoSPARQL.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "The published ontology and case study require a separate assessment of portable exchange and independent conformance.",
       "relatedModules": [
         "ORBIT-MOD-CORE"
       ]
@@ -300,20 +304,22 @@
       "informationDomains": [
         "semantics"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "W3C",
+      "officialUrl": "https://www.w3.org/TR/prov-o/",
       "specificationUrl": null,
       "repositoryUrl": null,
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate shared terminology, constraint or provenance representation.",
+      "sourceReferences": [
+        "https://www.w3.org/TR/prov-o/"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "Entity, activity and agent relationships can describe evidence derivation and attribution.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "The application must define the construction-specific meanings of planned and observed states.",
       "relatedModules": [
         "ORBIT-MOD-CORE"
       ]

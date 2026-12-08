@@ -115,20 +115,22 @@
         "resources-logistics",
         "manufacturing-twins"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "Industrial Digital Twin Association",
+      "officialUrl": "https://industrialdigitaltwin.org/en/content-hub/aasspecifications/specification-of-the-asset-administration-shell-part-1-metamodel-idta-number-01001",
       "specificationUrl": null,
       "repositoryUrl": null,
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate resource identity, classification or movement.",
+      "sourceReferences": [
+        "https://industrialdigitaltwin.org/en/content-hub/aasspecifications/specification-of-the-asset-administration-shell-part-1-metamodel-idta-number-01001"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "IDTA 01001 describes an asset administration shell and its submodel structure.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "Construction task links, workspaces and resource availability require a domain mapping or submodel.",
       "relatedModules": [
         "ORBIT-MOD-RESOURCES",
         "ORBIT-MOD-CORE"
@@ -272,20 +274,22 @@
       "informationDomains": [
         "scheduling-execution"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "Object Management Group",
+      "officialUrl": "https://www.omg.org/spec/BPMN/2.0.2/About-BPMN/",
       "specificationUrl": null,
       "repositoryUrl": null,
-      "version": null,
+      "version": "2.0.2",
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "sourceReferences": [
+        "https://www.omg.org/spec/BPMN/2.0.2/About-BPMN/"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "BPMN 2.0.2 can describe workflow roles and user tasks.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "Authorization and agent-specific provenance require an application policy.",
       "relatedModules": [
         "ORBIT-MOD-EXECUTION"
       ]
@@ -610,20 +614,22 @@
       "informationDomains": [
         "simulation-optimization"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "Modelica Association",
+      "officialUrl": "https://fmi-standard.org/",
       "specificationUrl": null,
       "repositoryUrl": null,
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate scenario representation or reproducible simulation.",
+      "sourceReferences": [
+        "https://fmi-standard.org/"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "Functional Mock-up Units package model interfaces for exchange and co-simulation.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "The surrounding scenario still needs explicit assumptions and separation of simulated and observed results.",
       "relatedModules": [
         "ORBIT-MOD-SIMULATION"
       ]
@@ -1004,20 +1010,22 @@
       "informationDomains": [
         "resources-logistics"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "buildingSMART International",
+      "officialUrl": "https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/lexical/IfcConstructionResource.htm",
       "specificationUrl": null,
       "repositoryUrl": null,
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate resource identity, classification or movement.",
+      "sourceReferences": [
+        "https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/HTML/lexical/IfcConstructionResource.htm"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "IFC describes construction resources such as labor, equipment and materials.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "Verify availability, calendars and assignments through actual exporters and independent importers.",
       "relatedModules": [
         "ORBIT-MOD-RESOURCES"
       ]
@@ -1614,20 +1622,22 @@
       "informationDomains": [
         "united-states-geospatial"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "National Institute of Standards and Technology",
+      "officialUrl": "https://www.nist.gov/pml/us-surveyfoot",
       "specificationUrl": null,
       "repositoryUrl": null,
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate US reference frame, epoch, vertical datum or unit handling.",
+      "sourceReferences": [
+        "https://www.nist.gov/pml/us-surveyfoot"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "NIST documents retirement of the U.S. survey foot and its use in historical records.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "Interpret legacy values with the unit declared by the source and retain that unit in provenance.",
       "relatedModules": [
         "ORBIT-MOD-SPATIAL"
       ]
@@ -1718,20 +1728,22 @@
       "informationDomains": [
         "manufacturing-twins"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "MTConnect Institute",
+      "officialUrl": "https://model.mtconnect.org/Version2.3/DeviceInformationModel/",
       "specificationUrl": null,
       "repositoryUrl": null,
-      "version": null,
+      "version": "2.3",
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Compare manufacturing twin approaches with construction needs.",
+      "sourceReferences": [
+        "https://model.mtconnect.org/Version2.3/DeviceInformationModel/"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "The device model describes equipment and the data items its agent reports.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "The equipment model needs a binding to a construction activity and its observation evidence.",
       "relatedModules": [
         "ORBIT-MOD-CORE"
       ]
@@ -1770,20 +1782,22 @@
       "informationDomains": [
         "united-states-geospatial"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "NOAA National Geodetic Survey",
+      "officialUrl": "https://geodesy.noaa.gov/datums/",
       "specificationUrl": null,
       "repositoryUrl": null,
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate US reference frame, epoch, vertical datum or unit handling.",
+      "sourceReferences": [
+        "https://geodesy.noaa.gov/datums/"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "NGS documents the datum and distinct NAD 83 realizations.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "Identify the realization and applicable coordinate epoch for repeatable transformations.",
       "relatedModules": [
         "ORBIT-MOD-SPATIAL"
       ]
@@ -1822,20 +1836,22 @@
       "informationDomains": [
         "united-states-geospatial"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "NOAA National Geodetic Survey",
+      "officialUrl": "https://geodesy.noaa.gov/datums/",
       "specificationUrl": null,
       "repositoryUrl": null,
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate US reference frame, epoch, vertical datum or unit handling.",
+      "sourceReferences": [
+        "https://geodesy.noaa.gov/datums/"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "NGS identifies NAVD 88 as a vertical datum and documents its role in elevation references.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "Keep NAVD 88 orthometric heights distinct from ellipsoid heights and report the transformation used.",
       "relatedModules": [
         "ORBIT-MOD-SPATIAL"
       ]
@@ -1848,20 +1864,22 @@
       "informationDomains": [
         "united-states"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "National Institute of Building Sciences",
+      "officialUrl": "https://nibs.org/nbims/v4/",
       "specificationUrl": null,
       "repositoryUrl": null,
-      "version": null,
+      "version": "4",
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Investigate US-specific applicability, guidance or sources.",
+      "sourceReferences": [
+        "https://nibs.org/nbims/v4/"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "Version 4 includes project BIM requirements, BIM execution planning, use definitions and COBie V3.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "Apply the relevant module for each contract or information delivery; explicit execution exchanges still require mappings.",
       "relatedModules": [
         "ORBIT-MOD-SPATIAL"
       ]
@@ -2143,20 +2161,22 @@
         "bim-geometry",
         "software"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "Alliance for OpenUSD",
+      "officialUrl": "https://openusd.org/release/intro.html",
       "specificationUrl": null,
       "repositoryUrl": null,
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate external asset and geometry representations.",
+      "sourceReferences": [
+        "https://openusd.org/release/intro.html"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "OpenUSD composes and overrides scene descriptions across layers.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "Verify which asset identities and BIM semantics survive export and composition.",
       "relatedModules": [
         "ORBIT-MOD-GEOMETRY",
         "ORBIT-MOD-CORE"
@@ -2248,20 +2268,22 @@
       "informationDomains": [
         "semantics"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "W3C",
+      "officialUrl": "https://www.w3.org/TR/shacl/",
       "specificationUrl": null,
       "repositoryUrl": null,
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate shared terminology, constraint or provenance representation.",
+      "sourceReferences": [
+        "https://www.w3.org/TR/shacl/"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "SHACL describes RDF graph constraints and machine-readable validation results.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "A project needs explicit mappings for provenance, decisions and the evidence used to review a violation.",
       "relatedModules": [
         "ORBIT-MOD-CORE"
       ]
