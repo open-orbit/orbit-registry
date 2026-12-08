@@ -8,20 +8,22 @@
       "informationDomains": [
         "scheduling-execution"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "Construction Industry Institute",
+      "officialUrl": "https://www.construction-institute.org/awp-overview",
       "specificationUrl": null,
       "repositoryUrl": null,
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "sourceReferences": [
+        "https://www.construction-institute.org/awp-overview"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "AWP organizes construction, engineering and installation work packages.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "The reviewed guidance leaves a portable workspace geometry, time-window and identity representation to the implementation.",
       "relatedModules": [
         "ORBIT-MOD-EXECUTION"
       ]
@@ -242,20 +244,22 @@
       "informationDomains": [
         "scheduling-execution"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "Lean Construction Institute",
+      "officialUrl": "https://leanconstruction.org/wp-content/uploads/2023/10/2023_LCI_LeanConstructionPlannerStandard-Work.pdf",
       "specificationUrl": null,
       "repositoryUrl": null,
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "sourceReferences": [
+        "https://leanconstruction.org/wp-content/uploads/2023/10/2023_LCI_LeanConstructionPlannerStandard-Work.pdf"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "LCI describes make-ready planning and tracking or removing constraints.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "A shared constraint vocabulary and evidence model need a digital mapping.",
       "relatedModules": [
         "ORBIT-MOD-EXECUTION"
       ]

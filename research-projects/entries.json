@@ -116,20 +116,22 @@
       "informationDomains": [
         "digital-twin-research"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "Digital Twin Construction research authors",
+      "officialUrl": "https://doi.org/10.1017/dce.2020.16",
       "specificationUrl": null,
       "repositoryUrl": null,
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Compare scope, evaluation evidence and interoperability mechanisms.",
+      "sourceReferences": [
+        "https://doi.org/10.1017/dce.2020.16"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "The published construction information systems framework describes closed-loop production control.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "Test any exchange conformance claim separately from the conceptual framework.",
       "relatedModules": [
         "ORBIT-MOD-CORE"
       ]

@@ -24,7 +24,8 @@
     "llms": "llms.txt",
     "sources": "sources/README.md",
     "validation": "tools/check.py",
-    "release": "RELEASING.md"
+    "release": "RELEASING.md",
+    "phaseOne": "assessments/phase-one.md"
   },
   "validationCommand": "python tools/check.py"
 }

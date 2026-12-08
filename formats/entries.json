@@ -164,20 +164,22 @@
       "informationDomains": [
         "geospatial"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "IETF",
+      "officialUrl": "https://www.rfc-editor.org/rfc/rfc7946",
       "specificationUrl": null,
       "repositoryUrl": null,
-      "version": null,
+      "version": "RFC 7946",
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate georeferencing, feature exchange and spatial representations.",
+      "sourceReferences": [
+        "https://www.rfc-editor.org/rfc/rfc7946"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "RFC 7946 uses longitude and latitude in WGS 84 decimal degrees for geographic feature interchange.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "Transform coordinates explicitly before exchanging them with a local projected CRS; preserve the source CRS as provenance.",
       "relatedModules": [
         "ORBIT-MOD-SPATIAL"
       ]
@@ -190,20 +192,22 @@
       "informationDomains": [
         "geospatial"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "Open Geospatial Consortium",
+      "officialUrl": "https://www.geopackage.org/",
       "specificationUrl": null,
       "repositoryUrl": null,
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate georeferencing, feature exchange and spatial representations.",
+      "sourceReferences": [
+        "https://www.geopackage.org/"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "The SQLite container can carry vector features and tiled data with spatial reference metadata.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "Model-to-feature identities and scheduling relationships require a separate crosswalk.",
       "relatedModules": [
         "ORBIT-MOD-SPATIAL"
       ]
@@ -268,20 +272,22 @@
       "informationDomains": [
         "bim-geometry"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "Khronos Group",
+      "officialUrl": "https://registry.khronos.org/glTF/",
       "specificationUrl": null,
       "repositoryUrl": null,
-      "version": null,
+      "version": "2.0",
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate external asset and geometry representations.",
+      "sourceReferences": [
+        "https://registry.khronos.org/glTF/"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "glTF 2.0 describes renderable 3D assets, their scene hierarchy and materials.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "Preserve an explicit link to the source element and georeferencing when exporting render assets.",
       "relatedModules": [
         "ORBIT-MOD-GEOMETRY"
       ]
@@ -398,20 +404,22 @@
       "informationDomains": [
         "scheduling-execution"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "Microsoft",
+      "officialUrl": "https://learn.microsoft.com/en-us/office-project/xml-data-interchange/task-elements-and-xml-structure?view=project-client-2016",
       "specificationUrl": null,
       "repositoryUrl": null,
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Evaluate planning data, production methods or execution constraints.",
+      "sourceReferences": [
+        "https://learn.microsoft.com/en-us/office-project/xml-data-interchange/task-elements-and-xml-structure?view=project-client-2016"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "MSPDI has task UIDs, calendar references and typed predecessor links with lag fields.",
       "potentialIntegrationPoints": [],
-      "knownLimitations": null,
+      "knownLimitations": "Verify calendar meaning and cross-project scope before translating links into elapsed time.",
       "relatedModules": [
         "ORBIT-MOD-EXECUTION"
       ]
