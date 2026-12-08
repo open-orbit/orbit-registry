@@ -11,7 +11,7 @@ the founding ORBIT catalog.
 | [Standards](standards/entries.json) | Standards, specifications and reference systems |
 | [Publications](publications/bibliography.json) | Structured bibliography |
 | [Pilot coverage](assessments/coverage.json) | Requirements-to-standards evidence |
-| [Gap assessment](assessments/gap-evidence.json) | Evidence from nine reviewed approaches |
+| [Gap assessment](assessments/gap-evidence.json) | Evidence from 13 reviewed approaches |
 | [Source policy](sources/README.md) | Verification status, provenance and permissions |
 | [Release procedure](RELEASING.md) | Check the catalog and prepare a pinned snapshot |
 
