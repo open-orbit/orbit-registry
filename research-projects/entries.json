@@ -188,24 +188,26 @@
     },
     {
       "id": "ORBIT-STD-NIST-DIGITAL-TWIN-CORE",
-      "name": "NIST Digital Twin Core",
+      "name": "Digital Twin Core Conceptual Models and Services",
       "abbreviation": null,
       "category": "research-initiative",
       "informationDomains": [
         "manufacturing-twins"
       ],
-      "responsibleOrganization": null,
-      "officialUrl": null,
+      "responsibleOrganization": "National Institute of Standards and Technology",
+      "officialUrl": "https://www.nist.gov/publications/digital-twin-core-conceptual-models-and-services",
       "specificationUrl": null,
       "repositoryUrl": null,
       "version": null,
       "publicationDate": null,
       "license": null,
       "standardizationStatus": null,
-      "sourceReferences": [],
-      "verificationStatus": "unverified",
-      "verificationDate": null,
-      "relevance": "Compare manufacturing twin approaches with construction needs.",
+      "sourceReferences": [
+        "https://www.nist.gov/publications/digital-twin-core-conceptual-models-and-services"
+      ],
+      "verificationStatus": "source-checked",
+      "verificationDate": "2026-12-07",
+      "relevance": "Compare the documented scope in the execution planning gap assessment.",
       "potentialIntegrationPoints": [],
       "knownLimitations": null,
       "relatedModules": [
